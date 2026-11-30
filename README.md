@@ -105,6 +105,8 @@ lecture you are working on. No local setup required.
 | 8.3 — Custom Tools with Real Data — **Solution** | <a href="https://colab.research.google.com/github/gopidon/claude-agent-sdk-course-code/blob/main/section-8-mcp/8_3_custom_tools_with_real_data_solution.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> |
 | 8.4 — Connecting a Local MCP Server (stdio) — **Starter** | <a href="https://colab.research.google.com/github/gopidon/claude-agent-sdk-course-code/blob/main/section-8-mcp/8_4_connecting_a_local_mcp_server_starter.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> |
 | 8.4 — Connecting a Local MCP Server (stdio) — **Solution** | <a href="https://colab.research.google.com/github/gopidon/claude-agent-sdk-course-code/blob/main/section-8-mcp/8_4_connecting_a_local_mcp_server_solution.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> |
+| 8.5 — Connecting to Remote MCP Servers (HTTP) — **Starter** | <a href="https://colab.research.google.com/github/gopidon/claude-agent-sdk-course-code/blob/main/section-8-mcp/8_5_connecting_to_remote_mcp_servers_starter.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> |
+| 8.5 — Connecting to Remote MCP Servers (HTTP) — **Solution** | <a href="https://colab.research.google.com/github/gopidon/claude-agent-sdk-course-code/blob/main/section-8-mcp/8_5_connecting_to_remote_mcp_servers_solution.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> |
 
 ---
 
