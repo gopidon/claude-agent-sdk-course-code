@@ -109,6 +109,8 @@ lecture you are working on. No local setup required.
 | 8.5 — Connecting to Remote MCP Servers (HTTP) — **Solution** | <a href="https://colab.research.google.com/github/gopidon/claude-agent-sdk-course-code/blob/main/section-8-mcp/8_5_connecting_to_remote_mcp_servers_solution.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> |
 | 8.6 — Managing MCP Tools — **Starter** | <a href="https://colab.research.google.com/github/gopidon/claude-agent-sdk-course-code/blob/main/section-8-mcp/8_6_managing_mcp_tools_starter.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> |
 | 8.6 — Managing MCP Tools — **Solution** | <a href="https://colab.research.google.com/github/gopidon/claude-agent-sdk-course-code/blob/main/section-8-mcp/8_6_managing_mcp_tools_solution.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> |
+| 8.7 — Hands-On: Build a Release-Readiness Agent — **Starter** | <a href="https://colab.research.google.com/github/gopidon/claude-agent-sdk-course-code/blob/main/section-8-mcp/8_7_hands_on_build_a_release_readiness_agent_starter.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> |
+| 8.7 — Hands-On: Build a Release-Readiness Agent — **Solution** | <a href="https://colab.research.google.com/github/gopidon/claude-agent-sdk-course-code/blob/main/section-8-mcp/8_7_hands_on_build_a_release_readiness_agent_solution.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> |
 
 ---
 
