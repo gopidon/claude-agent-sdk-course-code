@@ -113,6 +113,14 @@ lecture you are working on. No local setup required.
 | 8.7 — Hands-On: Build a Release-Readiness Agent — **Solution** | <a href="https://colab.research.google.com/github/gopidon/claude-agent-sdk-course-code/blob/main/section-8-mcp/8_7_hands_on_build_a_release_readiness_agent_solution.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> |
 
 ---
+## Section 9 — Claude Code Features in the SDK
+
+| Lecture | Notebook |
+|---|---|
+| 9.2 — Skills: Reusable Capabilities in Markdown — **Starter** | <a href="https://colab.research.google.com/github/gopidon/claude-agent-sdk-course-code/blob/main/section-9-claude-code-features/9_2_skills_starter.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> |
+| 9.2 — Skills: Reusable Capabilities in Markdown — **Solution** | <a href="https://colab.research.google.com/github/gopidon/claude-agent-sdk-course-code/blob/main/section-9-claude-code-features/9_2_skills_solution.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> |
+
+---
 
 ## Requirements
 
