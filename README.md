@@ -121,6 +121,7 @@ lecture you are working on. No local setup required.
 | 9.2 — Skills: Reusable Capabilities in Markdown — **Solution** | <a href="https://colab.research.google.com/github/gopidon/claude-agent-sdk-course-code/blob/main/section-9-claude-code-features/9_2_skills_solution.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> |
 | 9.3 — Slash Commands: Controlling the Session — **Starter** | <a href="https://colab.research.google.com/github/gopidon/claude-agent-sdk-course-code/blob/main/section-9-claude-code-features/9_3_slash_commands_starter.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> |
 | 9.3 — Slash Commands: Controlling the Session — **Solution** | <a href="https://colab.research.google.com/github/gopidon/claude-agent-sdk-course-code/blob/main/section-9-claude-code-features/9_3_slash_commands_solution.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> |
+| 9.4 — Project Memory: CLAUDE.md, Rules and Auto Memory | <a href="https://colab.research.google.com/github/gopidon/claude-agent-sdk-course-code/blob/main/section-9-claude-code-features/9_4_project_memory.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> |
 
 ---
 
