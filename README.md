@@ -124,6 +124,8 @@ lecture you are working on. No local setup required.
 | 9.4 — Project Memory: CLAUDE.md, Rules and Auto Memory | <a href="https://colab.research.google.com/github/gopidon/claude-agent-sdk-course-code/blob/main/section-9-claude-code-features/9_4_project_memory.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> |
 | 9.5 — Plugins: Packaging It All Together — **Starter** | <a href="https://colab.research.google.com/github/gopidon/claude-agent-sdk-course-code/blob/main/section-9-claude-code-features/9_5_plugins_starter.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> |
 | 9.5 — Plugins: Packaging It All Together — **Solution** | <a href="https://colab.research.google.com/github/gopidon/claude-agent-sdk-course-code/blob/main/section-9-claude-code-features/9_5_plugins_solution.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> |
+| 9.6 — Hands-On: Build a Patch-Day Agent — **Starter** | <a href="https://colab.research.google.com/github/gopidon/claude-agent-sdk-course-code/blob/main/section-9-claude-code-features/9_6_patch_day_agent_starter.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> |
+| 9.6 — Hands-On: Build a Patch-Day Agent — **Solution** | <a href="https://colab.research.google.com/github/gopidon/claude-agent-sdk-course-code/blob/main/section-9-claude-code-features/9_6_patch_day_agent_solution.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a> |
 
 ---
 
